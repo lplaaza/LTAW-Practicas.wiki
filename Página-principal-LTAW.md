@@ -1,4 +1,4 @@
-Por hacer:
+
 # Indice
 * [CV](#CV)
 * [Descripción técnica](#Descripción_técnica)
