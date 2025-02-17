@@ -5,7 +5,7 @@ Por hacer:
 * [Enlaces](#Enlaces)
 * [Licencia](#Licencia)
 # CV
-# Descripción_técnica
+# Descripción técnica
 # Enlaces
 # Licencia
 
