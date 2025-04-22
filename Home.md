@@ -1,4 +1,4 @@
-![](https://github.com/lplaaza/LTAW-Practicas/blob/main/P0/Logo-urjc.png?raw=true)
+![](https://github.com/lplaaza/LTAW-Practicas/blob/7cbc4ee228b34d3d5c1b7f8b0ea6a166c3a1ea3d/P0/banner.png)
 # Indice
 * [CV](#CV)
 * [Descripción técnica](#Descripción_técnica)
