@@ -6,7 +6,7 @@
 * [Licencia](#Licencia)
 # CV
 * Lucas Plaza Aenlle - 23 años
- **Estudios**
+##**Estudios**
 * Actualmente cursando [Grado en ingenieria en sistemas audiovisuales y comunicación](https://www.urjc.es/universidad/calidad/637-ingenieria-en-sistemas-audiovisuales-y-multimedia) / Rey Juan Carlos I
 # Descripción técnica
 # Enlaces
