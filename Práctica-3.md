@@ -60,7 +60,6 @@ Aplicación web de chat en tiempo real utilizando:
 - **Nicknames**: Cada usuario elige un nombre al entrar. Los mensajes y notificaciones usarán ese nombre.
 - **"Usuario está escribiendo..."**: Muestra un aviso cuando alguien está escribiendo.
 - **Sonidos**: Se reproduce un sonido cada vez que recibimos un nuevo mensaje (excepto los nuestros).
-- **Diseño**: Estilo visual mejorado con CSS.
 
 ## Instalación
 
