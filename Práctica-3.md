@@ -29,3 +29,21 @@ Abre el navegador y accede a: `http://localhost:3000`
 ## Requisitos
 
 - Navegador moderno.
+
+# Documentación Técnica - Chat Web con Socket.IO y Express
+
+## Descripción
+
+Aplicación web de chat en tiempo real utilizando:
+- Node.js (servidor)
+- Express (framework HTTP)
+- Socket.IO (comunicación en tiempo real)
+- HTML/CSS/JS (cliente)
+
+## Instalación
+
+```bash
+git clone https://github.com/usuario/chat-app.git
+cd chat-app
+npm install
+npm start
