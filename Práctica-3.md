@@ -26,6 +26,21 @@ Abre el navegador y accede a: `http://localhost:3000`
 - Otros usuarios serán notificados de tu llegada.
 - Al salir, los demás verán un aviso de desconexión.
 
+## Elegir nombre (nickname)
+
+Al ingresar, se te pedirá que introduzcas un nombre para identificarte en el chat.
+
+## Aviso de escritura
+
+Verás el mensaje "X está escribiendo..." cuando otro usuario esté redactando un mensaje.
+
+## Notificación sonora
+
+Se escuchará un sonido cuando llegue un nuevo mensaje (excepto los tuyos).
+
+> Asegúrate de tener activado el sonido en tu navegador.
+
+
 ## Requisitos
 
 - Navegador moderno.
@@ -50,3 +65,11 @@ node server.js
 
 🔗 El servidor se abrirá normalmente en:
 http://localhost:3000
+
+## Mejoras Implementadas
+
+- **Nicknames**: Cada usuario elige un nombre al entrar. Los mensajes y notificaciones usarán ese nombre.
+- **"Usuario está escribiendo..."**: Muestra un aviso cuando alguien está escribiendo.
+- **Sonidos**: Se reproduce un sonido cada vez que recibimos un nuevo mensaje (excepto los nuestros).
+- **Diseño**: Estilo visual mejorado con CSS.
+
