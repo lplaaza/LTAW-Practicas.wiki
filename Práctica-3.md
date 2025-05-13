@@ -1,4 +1,4 @@
-# Manual de Usuario - Chat Web
+# Manual de Usuario
 
 ## Acceso
 
