@@ -55,6 +55,13 @@ Aplicación web de chat en tiempo real utilizando:
 - Socket.IO (comunicación en tiempo real)
 - HTML/CSS/JS (cliente)
 
+## Mejoras Implementadas
+
+- **Nicknames**: Cada usuario elige un nombre al entrar. Los mensajes y notificaciones usarán ese nombre.
+- **"Usuario está escribiendo..."**: Muestra un aviso cuando alguien está escribiendo.
+- **Sonidos**: Se reproduce un sonido cada vez que recibimos un nuevo mensaje (excepto los nuestros).
+- **Diseño**: Estilo visual mejorado con CSS.
+
 ## Instalación
 
 ```bash
@@ -66,10 +73,5 @@ node server.js
 🔗 El servidor se abrirá normalmente en:
 http://localhost:3000
 
-## Mejoras Implementadas
 
-- **Nicknames**: Cada usuario elige un nombre al entrar. Los mensajes y notificaciones usarán ese nombre.
-- **"Usuario está escribiendo..."**: Muestra un aviso cuando alguien está escribiendo.
-- **Sonidos**: Se reproduce un sonido cada vez que recibimos un nuevo mensaje (excepto los nuestros).
-- **Diseño**: Estilo visual mejorado con CSS.
 
