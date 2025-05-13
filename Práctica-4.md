@@ -18,6 +18,10 @@ Abre la aplicación de escritorio o accede a la URL: `http://<IP_DEL_SERVIDOR>:3
 | `/hello`  | Recibes un saludo del servidor          |
 | `/date`   | Muestra la fecha y hora actuales        |
 
+### Elegir nombre (nickname)
+
+Al ingresar, se te pedirá que introduzcas un nombre para identificarte en el chat.
+
 ### Notificaciones
 
 - Verás un mensaje de bienvenida al conectarte.
