@@ -72,6 +72,3 @@ node server.js
 
 🔗 El servidor se abrirá normalmente en:
 http://localhost:3000
-
-
-
