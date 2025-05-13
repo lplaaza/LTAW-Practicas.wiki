@@ -43,7 +43,10 @@ Aplicación web de chat en tiempo real utilizando:
 ## Instalación
 
 ```bash
-git clone https://github.com/usuario/chat-app.git
-cd chat-app
+git clone https://github.com/lplaaza/LTAW-Practicas.git
+cd P3
 npm install
-npm start
+node server.js
+
+🔗 El servidor se abrirá normalmente en:
+http://localhost:3000
