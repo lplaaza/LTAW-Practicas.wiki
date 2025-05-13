@@ -62,5 +62,3 @@ git clone https://github.com/lplaaza/LTAW-Practicas.git
 cd P4
 npm install
 npm start
-
-🔗 El servidor se abrirá en: http://localhost:3000
