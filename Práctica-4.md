@@ -35,9 +35,6 @@ Al ingresar, se te pedirá que introduzcas un nombre para identificarte en el ch
 
 Sonará un aviso cuando llegue un nuevo mensaje (excepto los tuyos).
 
-### Mejoras Implementadas
-
-- **QR**: Aparece un qr que devuelve la url para conectarse como cliente al chat.
 
 ---
 
@@ -51,6 +48,10 @@ Aplicación de chat en tiempo real utilizando:
 - **Socket.IO** (comunicación en tiempo real)
 - **Electron** (interfaz gráfica)
 - **QRCode** (generación de código QR)
+
+## Mejoras Implementadas
+
+- **QR**: Aparece un qr que devuelve la url para conectarse como cliente al chat.
 
 ## Instalación
 
