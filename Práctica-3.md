@@ -30,7 +30,7 @@ Abre el navegador y accede a: `http://localhost:3000`
 
 - Navegador moderno.
 
-# Documentación Técnica - Chat Web con Socket.IO y Express
+# Documentación Técnica
 
 ## Descripción
 
