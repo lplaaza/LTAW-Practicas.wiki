@@ -43,3 +43,6 @@ cd P1
 2.Abre Pages/tienda.html en tu navegador.
 
 No requiere instalación de dependencias ni servidor.
+
+# Licencia
+![](https://camo.githubusercontent.com/69658c678d234ebb4230ea297050cf2a646d06fd33802db08411e48876f677f1/68747470733a2f2f75706c6f61642e77696b696d656469612e6f72672f77696b6970656469612f636f6d6d6f6e732f322f32662f43435f42592d53415f332e302e706e67)
